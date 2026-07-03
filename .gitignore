@@ -1,0 +1,14 @@
+# Python caches and compiles
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large model weights (exceeds GitHub's 100MB limit)
+**/sentiment_model/model.safetensors
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary mock files used for local screenshots
+**/mock_api.py
